@@ -1,0 +1,20 @@
+# ninja log v5
+3	1311	1649957346235312973	CMakeFiles/tower.dir/src/aircraftFactory.cpp.o	3c0b8b587d7babb2
+1	1380	1648559235468208472	CMakeFiles/tower.dir/src/img/image.cpp.o	3dabca01bf7615c6
+2	1813	1649957346735318092	CMakeFiles/tower.dir/src/tower_sim.cpp.o	3370a63893f6438d
+0	34	1650041134445833259	build.ninja	9f1d25d3a8ce0d4c
+1813	2009	1649957346927320058	tower	bda9f115c24e135f
+2	1261	1649957346183312441	CMakeFiles/tower.dir/src/main.cpp.o	4b1de17ef7338131
+2	1227	1649957346151312116	CMakeFiles/tower.dir/src/aircraft.cpp.o	6661d87676b163c7
+2	1383	1649957346307313711	CMakeFiles/tower.dir/src/tower.cpp.o	f21b9eb3d1d1b09b
+2	1161	1649957346083311420	CMakeFiles/tower.dir/src/GL/opengl_interface.cpp.o	81f4d2953748bef8
+2	1252	1649957346175312360	CMakeFiles/tower.dir/src/aircraftManager.cpp.o	f1f1c020040352ea
+1	1199	1650041373304436435	CMakeFiles/tower.dir/src/img/image.cpp.o	3dabca01bf7615c6
+2	1172	1650042947065068922	CMakeFiles/tower.dir/src/GL/opengl_interface.cpp.o	81f4d2953748bef8
+3	1272	1650042947165159251	CMakeFiles/tower.dir/src/aircraftManager.cpp.o	f1f1c020040352ea
+1	1282	1650042947177170093	CMakeFiles/tower.dir/src/aircraft.cpp.o	6661d87676b163c7
+2	1285	1650042947181173703	CMakeFiles/tower.dir/src/main.cpp.o	4b1de17ef7338131
+3	1388	1650042947281264035	CMakeFiles/tower.dir/src/aircraftFactory.cpp.o	3c0b8b587d7babb2
+2	1394	1650042947289271259	CMakeFiles/tower.dir/src/tower.cpp.o	f21b9eb3d1d1b09b
+2	1999	1650042947889813232	CMakeFiles/tower.dir/src/tower_sim.cpp.o	3370a63893f6438d
+1999	2193	1650042948081985676	tower	95f271d5f0bb555
